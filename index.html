@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Private Dating Club – Adult Connections Near You</title>
+<meta name="description" content="A private dating club for adults 18+. Meet someone for a little company in your city.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f0409">
+
+<!-- OG tags: ganti og:image dengan gambar netral (tanpa konten dewasa) agar preview aman di media sosial -->
+<meta property="og:title" content="Private Dating Club">
+<meta property="og:description" content="Elegant adult connections near you. 18+ only.">
+<meta property="og:type" content="website">
+<!-- <meta property="og:image" content="https://DOMAINKAMU.com/preview-netral.jpg"> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --maroon:#1f0409;
+  --maroon-2:#32070f;
+  --red:#e60039;
+  --rose:#ff4d6d;
+  --ink:#fff1f3;
+  --muted:#d7a9b2;
+  --glass:rgba(255,255,255,.07);
+  --glass-line:rgba(255,255,255,.16);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);color:var(--ink);
+  background:
+    radial-gradient(520px 380px at 90% -5%,rgba(230,0,57,.40),transparent 70%),
+    radial-gradient(480px 420px at -10% 55%,rgba(255,77,109,.22),transparent 70%),
+    var(--maroon);
+  background-attachment:fixed;
+  min-height:100vh;
+  display:flex;justify-content:center;
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+}
+.wrap{width:100%;max-width:460px;padding:12px 16px 28px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:10px}
+
+/* ---------- Slot iklan ---------- */
+.ad{margin:14px auto;text-align:center}
+.ad-tag{display:block;font-size:10px;letter-spacing:.08em;color:var(--muted);opacity:.75;margin-bottom:4px}
+.ad-box{
+  margin:0 auto;display:flex;align-items:center;justify-content:center;overflow:hidden;
+  background:var(--glass);border:1px dashed var(--glass-line);border-radius:12px;
+  color:var(--muted);font-size:11px;max-width:100%;
+}
+.ad-top .ad-box{width:320px;height:50px}
+.ad-rect .ad-box{width:300px;height:250px}
+.ad-native .ad-box{width:100%;min-height:120px;padding:8px}
+
+/* ---------- Header ---------- */
+.brand{text-align:center;margin:10px 0 18px}
+.online{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;font-size:12px;font-weight:600;
+  background:var(--glass);border:1px solid var(--glass-line);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#2bd96b;box-shadow:0 0 0 0 rgba(43,217,107,.7);animation:blink 1.4s infinite}
+@keyframes blink{0%{box-shadow:0 0 0 0 rgba(43,217,107,.65);opacity:1}50%{opacity:.35}70%{box-shadow:0 0 0 9px rgba(43,217,107,0)}100%{box-shadow:0 0 0 0 rgba(43,217,107,0);opacity:1}}
+h1{font-family:var(--serif);font-weight:700;font-size:38px;line-height:1.05;margin:16px 0 10px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:15px;line-height:1.55;max-width:36ch;margin:0 auto}
+.sub b{color:var(--rose)}
+
+/* ---------- Kartu kaca ---------- */
+.glass{
+  background:var(--glass);border:1px solid var(--glass-line);border-radius:22px;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 18px 40px rgba(0,0,0,.35);
+}
+.step{padding:16px}
+.hidden{display:none!important}
+
+/* ---------- Langkah 1 ---------- */
+.profile-hero{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--maroon-2)}
+.profile-hero img{width:100%;height:100%;object-fit:cover;display:block;filter:blur(4px);transform:scale(1.06)}
+.badge{
+  position:absolute;top:12px;left:12px;padding:6px 12px;border-radius:999px;
+  font-size:12px;font-weight:800;background:rgba(31,4,9,.72);border:1px solid var(--rose);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+.hero-cap{
+  position:absolute;left:0;right:0;bottom:0;padding:34px 14px 14px;
+  background:linear-gradient(transparent,rgba(31,4,9,.92));
+}
+.hero-cap strong{font-family:var(--serif);font-size:24px;display:block}
+.hero-cap span{font-size:13px;color:var(--muted)}
+.q{font-size:17px;font-weight:800;line-height:1.35;margin:16px 2px 12px;text-align:center}
+.btn-row{display:grid;grid-template-columns:1.2fr 1fr;gap:10px}
+
+.btn{
+  font-family:var(--sans);font-weight:800;font-size:16px;cursor:pointer;
+  border:0;border-radius:16px;padding:15px 14px;color:#fff;text-decoration:none;
+  display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  min-height:52px;transition:transform .15s ease;
+}
+.btn:active{transform:scale(.97)}
+.btn-main{background:linear-gradient(135deg,var(--red),var(--rose));box-shadow:0 10px 26px rgba(230,0,57,.45);animation:pulse 1.8s infinite}
+.btn-ghost{background:var(--glass);border:1px solid var(--glass-line)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(230,0,57,.65),0 10px 26px rgba(230,0,57,.45)}70%{box-shadow:0 0 0 16px rgba(230,0,57,0),0 10px 26px rgba(230,0,57,.45)}100%{box-shadow:0 0 0 0 rgba(230,0,57,0),0 10px 26px rgba(230,0,57,.45)}}
+.fine{font-size:11px;color:var(--muted);text-align:center;margin-top:12px;line-height:1.5}
+
+/* ---------- Loading ---------- */
+.loading{text-align:center;padding:38px 12px}
+.spinner{width:46px;height:46px;border-radius:50%;margin:0 auto 16px;border:4px solid rgba(255,255,255,.15);border-top-color:var(--rose);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading p{font-weight:600}
+.bar{height:6px;border-radius:99px;background:rgba(255,255,255,.12);margin:16px auto 0;max-width:240px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--rose));transition:width 1.8s ease}
+
+/* ---------- Hasil ---------- */
+.result-title{font-family:var(--serif);font-size:27px;line-height:1.15;text-align:center;margin:2px 0 4px}
+.result-sub{font-size:13px;color:var(--muted);text-align:center;margin-bottom:14px}
+.cards{display:grid;gap:10px;margin-bottom:16px}
+.pcard{display:flex;align-items:center;gap:12px;padding:10px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--glass-line)}
+.pcard .ph{width:64px;height:64px;border-radius:14px;overflow:hidden;flex:none;background:var(--maroon-2);position:relative}
+.pcard .ph img{width:100%;height:100%;object-fit:cover;display:block;filter:blur(2px);transform:scale(1.08)}
+.pcard .info{flex:1;min-width:0}
+.pcard .nm{font-weight:800;font-size:16px}
+.pcard .meta{font-size:12.5px;color:var(--muted);margin-top:2px}
+.pcard .tag{font-size:11px;font-weight:800;color:#2bd96b;display:flex;align-items:center;gap:6px;margin-top:4px}
+.pcard .tag .dot{width:7px;height:7px;animation:none;box-shadow:none}
+.pcard .km{font-weight:800;color:var(--rose);font-size:13px;white-space:nowrap}
+.cta{width:100%;font-size:18px;padding:18px 14px;min-height:60px}
+
+/* ---------- Footer ---------- */
+footer{margin-top:20px;text-align:center;font-size:11px;color:var(--muted);line-height:1.6}
+footer a{text-decoration:underline}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- =========================================================
+       SLOT IKLAN 1 – BANNER ATAS (320x50)
+       Tempel skrip Adsterra 320x50 di dalam <div class="ad-box"> di bawah ini.
+       Hapus teks placeholder "Slot 320x50" setelah skrip ditempel.
+       ========================================================= -->
+  <div class="ad ad-top">
+    <span class="ad-tag">Sponsored</span>
+    <div class="ad-box">
+      <!-- TEMPEL SKRIP ADSTERRA 320x50 DI SINI -->
+      Slot 320x50
+    </div>
+  </div>
+
+  <header class="brand">
+    <span class="online"><span class="dot"></span><span data-t="online">Online Now</span></span>
+    <h1 data-t="title">Private Dating Club</h1>
+    <p class="sub"><span data-t="members_pre">There are</span> <b id="memberCount">38</b> <span data-t="members_mid">active members in</span> <b id="cityName">Your Area</b> <span data-t="members_post">tonight</span>.</p>
+  </header>
+
+  <!-- ===================== LANGKAH 1 ===================== -->
+  <section id="step1" class="glass step" aria-live="polite">
+    <div class="profile-hero">
+      <!-- ==========================================================
+           GANTI FOTO: ubah nilai src di bawah dengan URL foto model Anda sendiri
+           (contoh: src="https://domainkamu.com/foto/model-1.jpg").
+           Pakai foto berpakaian sopan/elegan & punya izin pemakaian.
+           Efek blur 4px sudah diatur lewat CSS (.profile-hero img).
+           ========================================================== -->
+      <img id="heroImg" alt="Private profile photo" src="" data-placeholder="0">
+      <span class="badge" data-t="private_photo">Private Photo 18+</span>
+      <div class="hero-cap">
+        <strong>Valerie, 24</strong>
+        <span data-t="hero_sub">New member · Active a few minutes ago</span>
+      </div>
+    </div>
+    <p class="q" data-t="age_q">Are you 18+ and looking for a little company tonight?</p>
+    <div class="btn-row">
+      <button class="btn btn-main" id="yesBtn" data-t="yes">Yes, Continue</button>
+      <button class="btn btn-ghost" id="viewBtn" data-t="view">View Profile</button>
+    </div>
+    <p class="fine" data-t="fine1">Adults 18+ only. Free to try.</p>
+  </section>
+
+  <!-- ===================== LOADING ===================== -->
+  <section id="loading" class="glass step loading hidden" aria-live="polite">
+    <div class="spinner" aria-hidden="true"></div>
+    <p id="loadText" data-t="loading1">Matching your location...</p>
+    <div class="bar"><i id="barFill"></i></div>
+  </section>
+
+  <!-- ===================== LANGKAH 2: HASIL ===================== -->
+  <section id="result" class="glass step hidden" aria-live="polite">
+    <h2 class="result-title"><span data-t="result_title">We found matches in</span> <span id="cityName2">Your Area</span></h2>
+    <p class="result-sub" data-t="result_sub">3 members who fit your taste are online right now.</p>
+    <div class="cards" id="cards"></div>
+
+    <!-- Link afiliasi (Smartlink): ubah di variabel CONFIG.SMARTLINK pada bagian <script> -->
+    <a class="btn btn-main cta" id="ctaBtn" href="#" rel="sponsored noopener" target="_blank" data-t="cta">Enter the Private Club</a>
+    <p class="fine" data-t="fine2">By continuing, you confirm you are at least 18 years old. You will be taken to our partner site.</p>
+  </section>
+
+  <!-- =========================================================
+       SLOT IKLAN 2 – POSTER / MEDIUM RECTANGLE (300x250)
+       Tepat di bawah hasil kecocokan / tombol CTA.
+       ========================================================= -->
+  <div class="ad ad-rect">
+    <span class="ad-tag">Sponsored</span>
+    <div class="ad-box">
+      <!-- TEMPEL SKRIP ADSTERRA 300x250 DI SINI -->
+      Slot 300x250
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SLOT IKLAN 3 – NATIVE BANNER (sebelum footer)
+       Tempel kode Native Banner Adsterra (biasanya <script> + <div id="container-xxxx">).
+       ========================================================= -->
+  <div class="ad ad-native">
+    <span class="ad-tag">Sponsored</span>
+    <div class="ad-box">
+      <!-- TEMPEL SKRIP NATIVE BANNER ADSTERRA DI SINI -->
+      Slot Native Banner
+    </div>
+  </div>
+
+  <footer>
+    <p data-t="footer1">This page contains affiliate links and ads. We may earn a commission at no extra cost to you.</p>
+    <p>© <span id="yr"></span> Private Dating Club · <span data-t="footer2">18+ only</span></p>
+    <!-- Tambahkan tautan Kebijakan Privasi / Kontak Anda di sini agar lebih tepercaya:
+         <p><a href="/privacy.html">Privasi</a> · <a href="/contact.html">Kontak</a></p> -->
+  </footer>
+</main>
+
+<script>
+/* =================== PENGATURAN (edit bagian ini saja) =================== */
+const CONFIG = {
+  LANG: "en",                                   // "en" = English (aktif), "id" = Indonesia
+  SMARTLINK: "https://GANTI-DENGAN-SMARTLINK-KAMU.com", // <-- link afiliasi/Smartlink kamu
+  MEMBER_MIN: 24, MEMBER_MAX: 61,               // rentang angka "member aktif"
+  /* Profil yang ditampilkan di hasil kecocokan.
+     img: GANTI dengan URL foto model kamu sendiri (kosongkan = placeholder siluet). */
+  PROFILES: [
+    { name: "Aurel",  age: 23, km: 1.2, img: "" },   // <-- GANTI URL FOTO 1
+    { name: "Nadine", age: 26, km: 2.8, img: "" },   // <-- GANTI URL FOTO 2
+    { name: "Selin",  age: 25, km: 4.1, img: "" }    // <-- GANTI URL FOTO 3
+  ],
+  HERO_IMG: ""                                  // <-- GANTI URL FOTO KARTU PROFIL LANGKAH 1
+};
+
+/* =================== TEKS (Indonesia & Inggris) =================== */
+const I18N = {
+  id: {
+    online:"Online Sekarang", title:"Klub Kencan Privat",
+    members_pre:"Ada", members_mid:"member aktif di", members_post:"malam ini",
+    fallback_city:"sekitarmu",
+    private_photo:"Foto Privat 18+", hero_sub:"Baru bergabung · Aktif beberapa menit lalu",
+    age_q:"Apakah Anda berusia 18+ dan mencari kenalan santai malam ini?",
+    yes:"Ya, Lanjutkan", view:"Lihat Profil",
+    fine1:"Khusus pengguna dewasa 18 tahun ke atas. Gratis untuk dicoba.",
+    loading1:"Mencocokkan lokasi Anda...", loading2:"Mencari member yang online...", loading3:"Hampir selesai...",
+    result_title:"Kami menemukan kecocokan di",
+    result_sub:"3 member yang cocok dengan preferensimu sedang online.",
+    online_tag:"Online", away:"km dari kamu",
+    cta:"Buka Klub Privat Sekarang",
+    fine2:"Dengan melanjutkan, Anda menyatakan berusia minimal 18 tahun. Anda akan diarahkan ke situs mitra kami.",
+    footer1:"Situs ini memuat tautan afiliasi dan iklan. Kami dapat menerima komisi tanpa biaya tambahan untuk Anda.",
+    footer2:"Khusus 18+"
+  },
+  en: {
+    online:"Online Now", title:"Private Dating Club",
+    members_pre:"There are", members_mid:"active members in", members_post:"tonight",
+    fallback_city:"Your Area",
+    private_photo:"Private Photo 18+", hero_sub:"New member · Active a few minutes ago",
+    age_q:"Are you 18+ and looking for a little company tonight?",
+    yes:"Yes, Continue", view:"View Profile",
+    fine1:"Adults 18 and over only. Free to try.",
+    loading1:"Matching your location...", loading2:"Finding members who are online...", loading3:"Almost there...",
+    result_title:"We found matches in",
+    result_sub:"3 members who fit your taste are online right now.",
+    online_tag:"Online", away:"km away",
+    cta:"Enter the Private Club",
+    fine2:"By continuing, you confirm you are at least 18 years old. You will be taken to our partner site.",
+    footer1:"This page contains affiliate links and ads. We may earn a commission at no extra cost to you.",
+    footer2:"18+ only"
+  }
+};
+const T = I18N[CONFIG.LANG] || I18N.id;
+document.documentElement.lang = CONFIG.LANG;
+
+/* Placeholder siluet (data URI) – dipakai jika URL foto dikosongkan */
+function placeholder(a, b){
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'>
+    <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='${a}'/><stop offset='1' stop-color='${b}'/></linearGradient></defs>
+    <rect width='400' height='500' fill='url(#g)'/>
+    <circle cx='200' cy='190' r='72' fill='rgba(255,255,255,.28)'/>
+    <path d='M60 500c8-110 70-170 140-170s132 60 140 170z' fill='rgba(255,255,255,.28)'/></svg>`;
+  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+}
+const PH = [["#e60039","#32070f"],["#ff4d6d","#1f0409"],["#a1002a","#ff4d6d"],["#6b0018","#e60039"]];
+
+/* Terapkan teks */
+document.querySelectorAll("[data-t]").forEach(el => { const k = el.dataset.t; if (T[k]) el.textContent = T[k]; });
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* Gambar kartu langkah 1 */
+document.getElementById("heroImg").src = CONFIG.HERO_IMG || placeholder(...PH[0]);
+
+/* Jumlah member acak (stabil per jam supaya tidak berubah tiap refresh) */
+(function(){
+  const span = CONFIG.MEMBER_MAX - CONFIG.MEMBER_MIN + 1;
+  const seed = (new Date().getHours() * 7 + new Date().getDate() * 3) % span;
+  document.getElementById("memberCount").textContent = CONFIG.MEMBER_MIN + seed;
+})();
+
+/* =================== GEO-IP (ipwho.is → ipapi.co → fallback) =================== */
+let CITY = T.fallback_city;
+function setCity(c){
+  CITY = c || T.fallback_city;
+  document.getElementById("cityName").textContent = CITY;
+  document.getElementById("cityName2").textContent = CITY;
+}
+function fetchWithTimeout(url, ms){
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), ms);
+  return fetch(url, { signal: ctrl.signal }).finally(() => clearTimeout(t));
+}
+(async function detectCity(){
+  setCity(null);
+  try{
+    const r = await fetchWithTimeout("https://ipwho.is/", 4000);
+    const d = await r.json();
+    if (d && d.success !== false && d.city) return setCity(d.city);
+    throw new Error("no city");
+  }catch(e){
+    try{
+      const r2 = await fetchWithTimeout("https://ipapi.co/json/", 4000);
+      const d2 = await r2.json();
+      if (d2 && d2.city) return setCity(d2.city);
+    }catch(e2){ /* tetap pakai fallback */ }
+  }
+})();
+
+/* =================== KUIS 2 LANGKAH =================== */
+const $ = id => document.getElementById(id);
+let started = false;
+
+function buildCards(){
+  const wrap = $("cards");
+  wrap.innerHTML = "";
+  CONFIG.PROFILES.forEach((p, i) => {
+    const row = document.createElement("div");
+    row.className = "pcard";
+
+    const ph = document.createElement("div");
+    ph.className = "ph";
+    /* GANTI FOTO: URL diambil dari CONFIG.PROFILES[i].img di bagian PENGATURAN di atas. */
+    const img = document.createElement("img");
+    img.alt = "Foto profil " + p.name;
+    img.src = p.img || placeholder(...PH[(i + 1) % PH.length]);
+    ph.appendChild(img);
+
+    const info = document.createElement("div");
+    info.className = "info";
+    info.innerHTML = `<div class="nm"></div><div class="meta"></div>
+      <div class="tag"><span class="dot"></span><span></span></div>`;
+    info.querySelector(".nm").textContent = `${p.name}, ${p.age}`;
+    info.querySelector(".meta").textContent = CITY;
+    info.querySelector(".tag span:last-child").textContent = T.online_tag;
+
+    const km = document.createElement("div");
+    km.className = "km";
+    km.textContent = `${p.km.toString().replace(".", CONFIG.LANG === "id" ? "," : ".")} ${T.away.split(" ")[0]}`;
+
+    row.append(ph, info, km);
+    wrap.appendChild(row);
+  });
+}
+
+function startMatch(){
+  if (started) return;
+  started = true;
+  $("step1").classList.add("hidden");
+  $("loading").classList.remove("hidden");
+
+  const texts = [T.loading1, T.loading2, T.loading3];
+  const fill = $("barFill");
+  requestAnimationFrame(() => { fill.style.width = "100%"; });
+  texts.forEach((txt, i) => setTimeout(() => { $("loadText").textContent = txt; }, i * 700));
+
+  setTimeout(() => {
+    buildCards();
+    $("loading").classList.add("hidden");
+    $("result").classList.remove("hidden");
+    $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+  }, 2100);
+}
+
+$("yesBtn").addEventListener("click", startMatch);
+$("viewBtn").addEventListener("click", startMatch);
+$("ctaBtn").href = CONFIG.SMARTLINK;
+</script>
+</body>
+</html>
